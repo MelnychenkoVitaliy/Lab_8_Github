@@ -59,5 +59,4 @@ public class AlgorithmUtils {
         return voltage / resistance;
     }
 }
-
-// Зміна для завдання
+// Lab 8 completed
