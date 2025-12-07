@@ -59,3 +59,5 @@ public class AlgorithmUtils {
         return voltage / resistance;
     }
 }
+
+// Зміна для завдання
